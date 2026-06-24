@@ -1,0 +1,2 @@
+I used the terminal command nano to open up the CLI's text editor. I am using this to
+then stage, then commit to git as practice. 
